@@ -1,0 +1,16 @@
+$ python tiet_kiem.py
+Vừa đủ tiền: 0 tháng
+Mục tiêu 5.000.000đ, đang có 1.000.000đ, góp 800.000đ/tháng: 5 tháng
+Đã đủ tiền: 0 tháng
+Góp 0đ mỗi tháng: None
+Mục tiêu 100 triệu, góp 50.000đ/tháng: 2000 tháng
+
+$ python kiem_tra.py
+ĐẠT      | ví dụ 5 tháng
+ĐẠT      | đã đủ hoặc vượt mục tiêu
+ĐẠT      | góp vượt mục tiêu ở tháng cuối
+ĐẠT      | góp 0đ hoặc âm: None và dừng
+ĐẠT      | mục tiêu cần hàng nghìn tháng
+Kết quả: 5/5 mục đạt
+
+Bổ sung: 20.000 tháng, đủ tiền với mức góp không dương, 500 bộ dữ liệu đối chiếu công thức: ĐẠT.
